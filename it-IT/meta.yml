@@ -1,0 +1,23 @@
+title: Gara di tartarughe
+hero_image: images/banner.png
+description: Utilizza il modulo "random" per far gareggiare due tartarughe. La prima che raggiunge il traguardo vince.
+version: 1
+listed: true
+copyedit: false
+last_tested: "2025-01-01"
+landing: true
+steps:
+  - title: Aggiungi una tartaruga
+  - title: Aggiungi un'altra tartaruga
+    completion:
+      - engaged
+  - title: Aggiungi una terza tartaruga
+  - title: Aggiungi la quarta tartaruga
+  - title: Prepara la penna per tracciare la pista
+  - title: Numera la pista
+    completion:
+      - internal
+  - title: Disegna i segnali di pista
+  - title: Inizia la gara
+    completion:
+      - external

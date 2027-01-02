@@ -1,0 +1,4 @@
+name: "Gara di tartarughe completata"
+identifier: "editor-turtle-race-complete"
+type: "python"
+build: true

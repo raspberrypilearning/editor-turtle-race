@@ -1,0 +1,4 @@
+name: "Inizio della gara di tartarughe"
+identifier: "editor-turtle-race-starter"
+type: 'python'
+build: true
